@@ -1,0 +1,6 @@
+frames/
+journal_log.json
+*.mp4
+*.jpg
+__pycache__/
+.DS_Store
