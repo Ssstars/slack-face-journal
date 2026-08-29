@@ -4,7 +4,10 @@ a bot that captures my face at the exact moment of reading slack messages.
 
 ## demo
 
-https://github.com/Ssstars/slack-face-journal/raw/main/demo/demo.mp4
+
+
+https://github.com/user-attachments/assets/36694947-ddcf-4053-ba9b-46c320db6294
+
 
 it watches slack's dock badge, and the instant the badge gets louder (a new
 dot, or the unread count going up) it snaps your webcam with the real time
